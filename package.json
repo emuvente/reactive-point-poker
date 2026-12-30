@@ -29,7 +29,7 @@
     "@eslint/js": "^10.0.1",
     "@spiriit/vite-plugin-svg-spritemap": "^7.2.0",
     "eslint": "^10.14.0",
-    "firebase-tools": "^15.35.0",
+    "firebase-tools": "^16.0.1",
     "globals": "^17.14.0",
     "nib": "^1.2.0",
     "stylus": "^0.64.0",
